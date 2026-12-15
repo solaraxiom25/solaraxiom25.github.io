@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲中文幕字幕狼人在线观_狼人字幕在线观看_亚洲中文字幕影视平台</title>
+<meta name="description" content="亚洲中文幕字幕狼人在线观，专注提供狼人题材亚洲中文字幕在线观看服务，高清流畅、多端适配、字幕精准，打造值得信赖的中文字幕影视品牌。">
+<meta name="keywords" content="亚洲中文幕字幕狼人在线观,狼人字幕在线观看,亚洲中文字幕,狼人在线观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#0f8b8d;
+  --accent:#e8a33d;
+  --ink:#1a2233;
+  --muted:#5c6a80;
+  --line:#dbe3ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(26,34,51,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(245,248,252,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block}
+nav.main ul{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.92rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e6eefb;color:var(--brand);outline:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.28rem .3rem .28rem .7rem}
+.search-box input{border:0;outline:0;background:transparent;width:min(180px,32vw);font-size:.88rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:.82rem;cursor:pointer;transition:background .2s}
+.search-box button:hover{background:var(--brand-2)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{display:block;width:18px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#22365c 0%,#2f4b7c 45%,#0f8b8d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 20%,rgba(232,163,61,.28),transparent 45%),
+             radial-gradient(circle at 10% 90%,rgba(255,255,255,.12),transparent 40%);
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.6rem,3.2vw,2.6rem);line-height:1.35;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:#dbe6f5;max-width:38rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.72rem 1.35rem;
+  font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#3a2a08}
+.btn-primary:hover{background:#f2b656;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.35);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-16px;background:#fff;color:var(--brand);
+  border-radius:12px;padding:.7rem 1rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow)
+}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--accent)}
+.hero-stats div span{font-size:.82rem;color:#c6d4ea}
+
+/* section base */
+section{padding:3.4rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.4;color:var(--brand)}
+.sec-head p{color:var(--muted);margin-top:.6rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(26,34,51,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d3ea}
+.card figure{position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;left:12px;top:12px;background:rgba(47,75,124,.9);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.3rem}
+.card-body h3{font-size:1.05rem;color:var(--brand);margin-bottom:.45rem}
+.card-body p{font-size:.9rem;color:var(--muted)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.8rem;color:#8090a6}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.78rem;color:var(--muted);cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b97a15}
+.like-btn.liked{background:#fdf1dc;border-color:var(--accent);color:#a86a10;font-weight:700}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem 1rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* articles */
+.article-list{display:grid;gap:1.1rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:#c3d3ea;box-shadow:var(--shadow)}
+.article h3{font-size:1.02rem;color:var(--brand);margin-bottom:.35rem}
+.article p{font-size:.9rem;color:var(--muted)}
+.article .meta{font-size:.78rem;color:#8090a6;margin-top:.55rem;display:flex;gap:1rem;flex-wrap:wrap}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.45rem .8rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);white-space:nowrap;transition:.2s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.fav-btn.on{background:#e5f5f4;border-color:var(--brand-2);color:#0b6d6f;font-weight:700}
+
+/* about / stats band */
+.band{background:linear-gradient(115deg,#eaf1fb,#e6f4f3);border-block:1px solid var(--line)}
+.band .grid-2{align-items:center;gap:2.6rem}
+.band h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--brand);margin-bottom:.9rem}
+.band p{color:var(--muted);margin-bottom:.8rem}
+.mini-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+.mini-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem}
+.mini-stats strong{display:block;font-size:1.3rem;color:var(--brand-2)}
+.mini-stats span{font-size:.8rem;color:var(--muted)}
+.band figure img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.96rem;font-weight:600;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--brand-2);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;color:var(--muted);padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:280px}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,#22365c,#0f8b8d);color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{font-size:clamp(1.25rem,2.2vw,1.6rem);margin-bottom:.4rem}
+.cta p{color:#d3e2f1;font-size:.92rem;max-width:36rem}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+
+/* footer */
+footer.site{background:#1b2740;color:#b8c6dc;padding:3rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer p,footer li{font-size:.85rem;line-height:1.9;color:#9fb0c9}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid #2c3a55;margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.78rem;color:#8195b0}
+.copy-toast{
+  position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:#22365c;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.85rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.copy-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);cursor:pointer;
+  box-shadow:var(--shadow);font-size:1.1rem;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:12px}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0}
+  .hero-figure{max-width:560px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.7rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.show{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.65rem .8rem}
+  .burger{display:flex}
+  .nav-tools .search-box{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .band .grid-2{gap:1.6rem}
+  .mini-stats{grid-template-columns:1fr 1fr}
+  .cta{padding:2rem 1.3rem;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr;gap:1.5rem}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亚洲中文幕字幕狼人在线观",
+  "alternateName":"狼人字幕在线观看",
+  "url":"https://www.yazhou-zhongwen-mu.example/",
+  "description":"亚洲中文幕字幕狼人在线观，提供狼人题材亚洲中文字幕在线观看服务，高清流畅、字幕精准。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"亚洲中文幕字幕狼人在线观",
+    "foundingDate":"2019-06-01"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yazhou-zhongwen-mu.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="亚洲中文幕字幕狼人在线观 首页">
+      <span class="dot" aria-hidden="true"></span>亚洲中文幕字幕狼人在线观
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#featured">精选片单</a></li>
+        <li><a href="#insight">字幕解析</a></li>
+        <li><a href="#brand">品牌实力</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索片名或题材" aria-label="搜索片名或题材">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">亚洲中文幕字幕<em>狼人在线观</em>：为中文字幕而生的一站式观影品牌</h1>
+        <p class="lead">
+          从亚洲各地精选狼人题材与都市奇幻影像，配合逐句校对的中文字幕，让对白、氛围与情绪都被完整保留。
+          亚洲中文幕字幕狼人在线观坚持「看得懂、看得清、看得舒服」三件事，用稳定的播放与精准的字幕，陪你把每一个夜晚的悬念看到答案。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">立即浏览片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,800+</strong><span>中文字幕成片</span></div>
+          <div><strong>96%</strong><span>字幕校对通过率</span></div>
+          <div><strong>12 端</strong><span>全设备播放适配</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="亚洲中文幕字幕狼人在线观品牌首页展示的暗调影院场景" width="900" height="675" loading="eager">
+        <span class="hero-badge">字幕先于声音抵达</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Featured Selection</span>
+        <h2 id="featured-title">狼人题材精选片单，亚洲中文字幕一键直达</h2>
+        <p>以下片单围绕狼人题材与亚洲中文字幕展开，覆盖悬疑、都市奇幻、群像情感与轻喜剧四类气质，可按题材筛选，找到适合今晚的那一部。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="按题材筛选片单">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="奇幻" type="button">奇幻</button>
+        <button class="chip" data-filter="情感" type="button">情感</button>
+        <button class="chip" data-filter="轻喜" type="button">轻喜剧</button>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-cat="悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=600&q=65"
+                 alt="狼人题材悬疑片中月夜森林的中文字幕画面" loading="lazy" width="600" height="375">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>月夜回声</h3>
+            <p>小镇连续三个满月夜出现同一段低吼，字幕组以旁注形式还原方言线索，让线索链在中文字幕里第一次完整闭合。</p>
+            <div class="card-meta">
+              <span>中文字幕 · 4K</span>
+              <button class="like-btn" type="button" data-count="128"><span aria-hidden="true">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="奇幻">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=65"
+                 alt="狼人奇幻片中雾气山林与中文字幕叠加的镜头" loading="lazy" width="600" height="375">
+            <span class="tag">奇幻</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾山契约</h3>
+            <p>古老族群与现代城市的双重叙事，字幕采用双层标注区分人形与兽形对白，亚洲中文字幕的层次感由此建立。</p>
+            <div class="card-meta">
+              <span>中文字幕 · 高清</span>
+              <button class="like-btn" type="button" data-count="96"><span aria-hidden="true">♡</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情感">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=65"
+                 alt="狼人情感题材中两个人在夜色天台对话的中文字幕场景" loading="lazy" width="600" height="375">
+            <span class="tag">情感</span>
+          </figure>
+          <div class="card-body">
+            <h3>夜行者来信</h3>
+            <p>一封跨越季节的信串起两个身份，字幕组保留原文语气词，让中文对白依旧保留原作的克制与温度。</p>
+            <div class="card-meta">
+              <span>中文字幕 · 1080P</span>
+              <button class="like-btn" type="button" data-count="210"><span aria-hidden="true">♡</span><span class="num">210</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="轻喜">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=65"
+                 alt="狼人轻喜剧中城市街头霓虹与中文字幕的轻松画面" loading="lazy" width="600" height="375">
+            <span class="tag">轻喜</span>
+          </figure>
+          <div class="card-body">
+            <h3>满月房东</h3>
+            <p>合租屋里的秘密在每个满月被放大，字幕用轻快短句承接笑点节奏，亚洲中文字幕也能自然读懂梗。</p>
+            <div class="card-meta">
+              <span>中文字幕 · 高清</span>
+              <button class="like-btn" type="button" data-count="74"><span aria-hidden="true">♡</span><span class="num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=600&q=65"
+                 alt="狼人悬疑片档案室与线索字幕的场景" loading="lazy" width="600" height="375">
+            <span class="tag">悬疑</span>
+          </figure>
+          <div class="card-body">
+            <h3>第七份档案</h3>
+            <p>调查者与调查对象在镜头前反复交换身份，字幕保留称谓变化，帮助观众追踪真相的关键转折。</p>
+            <div class="card-meta">
+              <span>中文字幕 · 4K</span>
+              <button class="like-btn" type="button" data-count="163"><span aria-hidden="true">♡</span><span class="num">163</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="奇幻">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=600&q=65"
+                 alt="狼人奇幻片星空与野外观测的中文字幕画面" loading="lazy" width="600" height="375">
+            <span class="tag">奇幻</span>
+          </figure>
+          <div class="card-body">
+            <h3>星落之潮</h3>
+            <p>族群传说与天象周期呼应，字幕组在专有名词首次出现时加入简短释义，让世界观更易进入。</p>
+            <div class="card-meta">
+              <span>中文字幕 · 1080P</span>
+              <button class="like-btn" type="button" data-count="118"><span aria-hidden="true">♡</span><span class="num">118</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前题材下暂未匹配到片目，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insight-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Subtitle Insight</span>
+        <h2 id="insight-title">字幕解析：中文字幕如何让狼人故事更好看</h2>
+        <p>字幕不是把声音换成文字，而是把文化、语气与节奏一起带过来。以下四篇解析围绕亚洲中文字幕与狼人题材的观看体验展开。</p>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article">
+          <div>
+            <h3>称谓一致性：狼人题材中文字幕的第一道门槛</h3>
+            <p>狼人题材常出现人形、兽形与族群身份三套称谓，若中文字幕前后不统一，观众会在关键情节里失去判断依据。我们采用统一词表加人工回看的方式，确保同一角色在不同形态下的称呼有迹可循。</p>
+            <div class="meta"><span>字幕解析</span><span>2026-11-18</span><span>阅读 4,120</span></div>
+          </div>
+          <button class="fav-btn" type="button">收藏</button>
+        </article>
+        <article class="article">
+          <div>
+            <h3>环境音与对白的取舍：亚洲中文字幕的留白技巧</h3>
+            <p>氛围浓的段落里，字幕若逐字堆满会遮挡画面。我们在亚洲中文幕字幕的排版中保留必要留白，把拟声提示压缩为简短标注，让观众既能感知环境，又不被文字打断情绪。</p>
+            <div class="meta"><span>字幕解析</span><span>2026-11-06</span><span>阅读 3,680</span></div>
+          </div>
+          <button class="fav-btn" type="button">收藏</button>
+        </article>
+        <article class="article">
+          <div>
+            <h3>笑点与悬念：两种节奏在中文字幕里的不同处理</h3>
+            <p>轻喜剧需要字幕短促有弹性，悬疑段落则需要字幕稳、准、轻。我们为不同题材建立不同的断句规则，让狼人在线观看的每一分钟都不被字幕拖慢或抢戏。</p>
+            <div class="meta"><span>字幕解析</span><span>2026-10-27</span><span>阅读 2,940</span></div>
+          </div>
+          <button class="fav-btn" type="button">收藏</button>
+        </article>
+        <article class="article">
+          <div>
+            <h3>从校对到上线：一条亚洲中文字幕的完整旅程</h3>
+            <p>一条字幕通常要经过初译、术语对照、时间轴校准与终审四道工序。亚洲中文幕字幕狼人在线观将每道工序记录在案，观众看到的每一行，都有可追溯的校对痕迹。</p>
+            <div class="meta"><span>字幕解析</span><span>2026-10-12</span><span>阅读 5,205</span></div>
+          </div>
+          <button class="fav-btn" type="button">收藏</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section id="brand" class="band" aria-labelledby="brand-title">
+    <div class="wrap grid grid-2">
+      <div>
+        <h2 id="brand-title">品牌实力：把狼人故事讲成看得懂的中文</h2>
+        <p>亚洲中文幕字幕狼人在线观起步于一支小型字幕爱好小组，最初只为把零散的狼人题材影像整理成可读的中文版本。随着片源与观众同步增长，我们建立了术语库、时间轴规范与终审机制，逐步形成现在的中文字幕服务体系。</p>
+        <p>我们相信，好的亚洲中文字幕不抢镜、不缺席：需要在场时准确出现，需要安静时得体退后。狼人在线观看的体验，最终取决于这些细节是否被认真对待。</p>
+        <div class="mini-stats">
+          <div><strong>2019</strong><span>品牌正式上线</span></div>
+          <div><strong>4 道</strong><span>字幕校对工序</span></div>
+          <div><strong>3,800+</strong><span>成片字幕库</span></div>
+          <div><strong>7×12</strong><span>在线响应时段</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=65"
+             alt="亚洲中文幕字幕团队进行字幕校对与时间轴校准的工作场景" loading="lazy" width="800" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2 id="guide-title">观看指南：三步完成亚洲中文幕字幕狼人在线观</h2>
+        <p>无需复杂设置，按以下方式即可获得稳定的中文字幕观看体验。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3>第一步 · 选择片目</h3>
+            <p>在精选片单中按悬疑、奇幻、情感或轻喜剧筛选，点击片名即可进入中文字幕详情页，查看字幕版本与清晰度说明。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第二步 · 调整字幕</h3>
+            <p>播放页支持字幕大小、描边与位置调整。亚洲中文字幕默认使用高对比配色，移动端横屏时可自动切换更紧凑的字幕排版。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>第三步 · 收藏与回看</h3>
+            <p>点击收藏即可把片目加入个人清单，下次打开可继续上次进度。狼人在线观看支持断点续播，换设备也能接着看。</p>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:2rem" class="cta">
+        <div>
+          <h2>把中文字幕这件事，做得再细一点</h2>
+          <p>订阅片单更新提醒，第一时间获取狼人题材新片与亚洲中文字幕版本上线通知。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="subscribeBtn" type="button">订阅更新提醒</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于亚洲中文幕字幕狼人在线观与中文字幕观看的常见疑问，点击展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            亚洲中文幕字幕狼人在线观的字幕是人工校对吗？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>是的。所有上线的中文字幕均经过初译、术语对照、时间轴校准与终审四道工序，狼人题材中的族群称谓与形态描述有独立词表，避免前后不一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            狼人在线观看支持哪些设备？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>支持手机、平板、笔记本与电视投屏，共 12 类终端适配。移动端可横屏观看，字幕位置会自动避开画面主体。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            字幕显示太小或太大怎么办？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>播放页提供字幕大小、描边与位置的即时调整，设置会按设备记忆。亚洲中文字幕默认开启抗锯齿描边，浅色画面下依然清晰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            片单多久更新一次？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>精选片单每周更新一次，狼人题材新片与亚洲中文字幕版本上线会同步发布通知，可通过订阅更新提醒获取。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>亚洲中文幕字幕狼人在线观</h3>
+        <p>专注狼人题材与亚洲中文字幕的在线观看品牌，坚持字幕精准、播放稳定、多端适配，让每一段故事都被完整读懂。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#insight">字幕解析</a></li>
+          <li><a href="#brand">品牌实力</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#featured">狼人字幕在线观看</a></li>
+          <li><a href="#featured">亚洲中文字幕</a></li>
+          <li><a href="#guide">狼人在线观看</a></li>
+          <li><a href="#insight">中文字幕校对</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li>字幕校对：7×12 在线响应</li>
+          <li>播放适配：手机 / 平板 / 电视</li>
+          <li>更新节奏：每周片单更新</li>
+          <li>品牌上线：2019 年 6 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 亚洲中文幕字幕狼人在线观 · 保留所有权利</span>
+      <span>内容仅用于品牌展示与字幕解析交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="copy-toast" id="toast" role="status" aria-live="polite">链接已复制</div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('show');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('show');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 卡片标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    if(!q){ 
+      cards.forEach(function(c){c.style.display='';});
+      emptyTip.style.display='none';
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+    emptyTip.textContent = shown ? '' : '未找到与「' + q + '」相关的片目，请尝试其他关键词。';
+    document.getElementById('featured').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.querySelector('span[aria-hidden]').textContent = '♡';
+        n = Math.max(0, n - 1);
+      }else{
+        btn.classList.add('liked');
+        btn.querySelector('span[aria-hidden]').textContent = '♥';
+        n = n + 1;
+      }
+      btn.setAttribute('data-count', n);
+      numEl.textContent = n;
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 订阅提示 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('订阅成功，片单更新将第一时间提醒你');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
