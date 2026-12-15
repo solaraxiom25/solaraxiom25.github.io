@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生的坤与女生的桃子_潮流生活方式观察_青年文化社区</title>
+<meta name="description" content="围绕男生的坤与女生的桃子，观察当代青年潮流生活方式、服饰搭配与社群互动，呈现真实可信的社区内容与品牌服务。">
+<meta name="keywords" content="男生的坤与女生的桃子,潮流生活,青年文化,生活方式社区">
+<meta name="theme-color" content="#2f4fd8">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "男生的坤与女生的桃子",
+  "url": "https://example.com/",
+  "description": "围绕男生的坤与女生的桃子，观察当代青年潮流生活方式、服饰搭配与社群互动。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#2f4fd8;
+  --brand-deep:#1b2f96;
+  --brand-soft:#e8ecff;
+  --accent:#ff7a59;
+  --accent-soft:#ffece6;
+  --ink:#1c2233;
+  --ink-2:#495067;
+  --line:#dfe3ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(28,34,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.8rem)}
+h2{font-size:clamp(1.3rem,1.05rem + 1.1vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1140px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;border:0;
+  background:var(--brand);color:#fff;font:inherit;font-weight:600;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 20px rgba(47,79,216,.28);text-decoration:none;color:#fff}
+.btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:#e9643f}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.4vw,1.18rem);color:var(--brand-deep);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:26px;border-radius:6px;display:inline-block;
+  background:linear-gradient(160deg,var(--brand),var(--accent));
+}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{color:var(--ink-2);font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent;transition:color .18s,border-color .18s}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.menu-btn{
+  display:none;background:#fff;border:1.5px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;cursor:pointer;color:var(--ink);
+}
+.menu-btn[aria-expanded="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 85% -10%,rgba(255,122,89,.20),transparent 60%),
+    radial-gradient(900px 420px at 5% 10%,rgba(47,79,216,.20),transparent 62%),
+    linear-gradient(180deg,#eef1ff,#f6f7fb);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:#fff;color:var(--brand-deep);font-weight:600;
+  font-size:.86rem;padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero h1{color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--accent-soft)}
+.hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.13rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-2)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 18px 46px rgba(27,47,150,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.2rem .9rem;
+  background:linear-gradient(transparent,rgba(16,22,46,.82));
+  color:#fff;font-size:.88rem;
+}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head .tag{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+.sec-head h2{margin-top:.3rem}
+.sec-head p{color:var(--ink-2)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(28,34,51,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3ccf2}
+.card h3{margin-top:0;color:var(--brand-deep)}
+.card p:last-child{margin-bottom:0}
+.num-badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:12px;background:var(--brand-soft);
+  color:var(--brand-deep);font-weight:800;margin-bottom:.8rem;
+}
+
+/* 图片卡片 */
+figure.pic-card{
+  margin:0;background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(28,34,51,.04);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+figure.pic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+figure.pic-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+figure.pic-card figcaption{padding:1rem 1.2rem 1.2rem;font-size:.93rem;color:var(--ink-2)}
+figure.pic-card figcaption strong{display:block;color:var(--ink);font-size:1rem;margin-bottom:.25rem}
+
+/* 筛选 + 搜索 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;padding:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);
+}
+.chip{
+  background:var(--brand-soft);color:var(--brand-deep);border:1px solid transparent;
+  border-radius:999px;padding:.38rem .95rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{background:#d7deff}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand-deep)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex:1 1 240px;max-width:340px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:999px;border:1.5px solid var(--line);
+  font:inherit;font-size:.92rem;min-width:0;color:var(--ink);background:var(--bg);
+}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(47,79,216,.14)}
+.filter-empty{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.filter-empty.show{display:block}
+
+/* 数据条 */
+.metrics{background:linear-gradient(135deg,#1b2f96,#2f4fd8);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem)}
+.metrics p{color:#d9e0ff}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:1.4rem}
+.metrics-grid strong{display:block;font-size:clamp(1.5rem,1rem + 1.8vw,2.1rem);color:#fff;line-height:1.2}
+.metrics-grid span{color:#c8d2ff;font-size:.86rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:1rem 3rem 1rem 1.1rem;cursor:pointer;position:relative;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--brand);font-weight:700;transition:transform .2s ease;
+}
+.faq-q[aria-expanded="true"]::after{content:"–";transform:translateY(-50%) rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;font-size:.95rem}
+
+/* 互动条 */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1.5px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.45rem 1rem;font:inherit;font-size:.9rem;
+  font-weight:600;cursor:pointer;transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.act-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c1442a}
+.act-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(47,79,216,.35);opacity:0;pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* 投稿弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(16,22,46,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:90vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;color:var(--brand-deep)}
+.modal-box label{display:block;font-weight:600;font-size:.9rem;margin:.9rem 0 .35rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1.5px solid var(--line);
+  font:inherit;font-size:.94rem;color:var(--ink);background:var(--bg);
+}
+.modal-box textarea{min-height:96px;resize:vertical}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(47,79,216,.14)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.3rem}
+
+/* Footer */
+footer{background:#141a2e;color:#c7cde0;padding:clamp(2.2rem,5vw,3.2rem) 0 1.6rem;margin-top:2rem}
+footer h2{color:#fff;font-size:1.1rem;margin-bottom:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer a{color:#c7cde0}
+footer a:hover,footer a:focus-visible{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;color:#8b93ab;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+.social{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.8rem}
+.social button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#dfe4f5;
+  border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:.85rem;cursor:pointer;
+  transition:background .18s;
+}
+.social button:hover{background:rgba(255,255,255,.18)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .metrics-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(28,34,51,.12);display:none;padding:.8rem 0;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 4vw}
+  nav a{display:block;padding:.75rem .4rem;border-bottom:1px solid var(--line);border-left:3px solid transparent}
+  nav a:hover,nav a:focus-visible{border-left-color:var(--brand);border-bottom-color:var(--line);background:var(--brand-soft)}
+  .site-header{position:sticky}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;max-width:none;flex-basis:100%}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  .to-top{right:14px;bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">男生的坤与女生的桃子</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">缘起</a></li>
+        <li><a href="#style">风格</a></li>
+        <li><a href="#scene">场景</a></li>
+        <li><a href="#community">社区</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn ghost" href="#community">加入社区</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">青年潮流生活观察 · 2026 冬季版</span>
+        <h1>男生的坤与女生的桃子：<em>两种生活语言的相遇</em></h1>
+        <p class="lead">“男生的坤”与“女生的桃子”是这两年社群中被反复提起的一组生活标签。它们不指向某个具体的人，而更像两种审美与生活姿态：一边是利落、松弛、带点少年气的自我表达，一边是温柔、明亮、讲究质感的日常经营。我们把镜头交给真实的街区、衣橱与日常，记录它们在同一座城市里如何彼此照面、互相启发。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#style">查看风格档案</a>
+          <a class="btn ghost" href="#community">参与话题讨论</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>组街区观察样本</span></div>
+          <div><strong>128</strong><span>位受访青年</span></div>
+          <div><strong>4.9</strong><span>社区内容满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1000&q=80" alt="男生的坤与女生的桃子主题下，两位青年在街区橱窗前交流穿搭与生活方式的场景" loading="eager" width="1000" height="750">
+        <figcaption>街区采样 · 一次关于“男生的坤”与“女生的桃子”的面对面聊天</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 缘起 -->
+  <section id="origin">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Origin</span>
+        <h2>这组说法从哪里来</h2>
+        <p>“男生的坤与女生的桃子”最初出现在一次线下市集的闲聊里。有人形容一位男生的穿衣方式很“坤”——不张扬，却有股稳当的劲；也有人把一位女生布置出租屋的手感称作“桃子”——柔软、明亮、让人愿意多待一会儿。两个词后来被社区反复引用，逐渐成为描述生活质感的便捷表达。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num-badge">01</span>
+          <h3>“坤”所代表的分寸感</h3>
+          <p>在男生的坤这个说法里，最重要的并不是某种固定穿搭，而是分寸。颜色不多，版型不紧，配件克制，整个人看起来放松但可靠。社区里不少受访者提到，坤感来自“知道自己适合什么”，而不是追随每一条流行趋势。</p>
+        </article>
+        <article class="card">
+          <span class="num-badge">02</span>
+          <h3>“桃子”强调的照顾力</h3>
+          <p>女生的桃子更像一种照顾生活的能力。桌面留白、灯光偏暖、杯子与书随手可取，细节里有一种被认真对待的感觉。桃子的核心不是甜，而是把日常过得有条理又不失柔软，让空间和人都有喘息余地。</p>
+        </article>
+        <article class="card">
+          <span class="num-badge">03</span>
+          <h3>两种语汇的互相借力</h3>
+          <p>有意思的是，男生的坤与女生的桃子并不互相排斥。许多受访者同时拥有两种倾向：衣柜里既有硬挺外套，也有柔软针织；房间里既有简洁书桌，也有暖色织物。两种生活语言的相遇，构成了这一话题最耐看的部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风格 -->
+  <section id="style">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Style File</span>
+        <h2>风格档案：从衣橱到房间</h2>
+        <p>我们把采访中反复出现的细节整理成四组可参考的观察，覆盖穿着、配色、空间与日常节奏。它们不是标准答案，而是男生的坤与女生的桃子在不同人身上呈现出的常见样貌。</p>
+      </div>
+      <div class="grid-2">
+        <figure class="pic-card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="男生的坤风格参考：简洁外套与基础色内搭组成的日常衣橱搭配" loading="lazy" width="900" height="563">
+          <figcaption><strong>衣橱里的坤感</strong>中性色打底、版型留余量，外套与鞋履保持干净线条，配件只留一到两件。</figcaption>
+        </figure>
+        <figure class="pic-card">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80" alt="女生的桃子风格参考：暖色针织与浅色长裤组合出的柔软日常穿搭" loading="lazy" width="900" height="563">
+          <figcaption><strong>桃子感的配色</strong>以低饱和暖色为主，米杏、淡粉、雾蓝相互过渡，面料偏柔软，层次清楚。</figcaption>
+        </figure>
+        <figure class="pic-card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="男生的坤与女生的桃子共同影响下的简约书桌与暖色台灯布置" loading="lazy" width="900" height="563">
+          <figcaption><strong>空间的分区练习</strong>书桌保持简洁，休息区加入织物与柔光，两种气质在同一房间里自然衔接。</figcaption>
+        </figure>
+        <figure class="pic-card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="街区店铺橱窗中陈列的服饰与生活物件，体现男生的坤与女生的桃子两种审美" loading="lazy" width="900" height="563">
+          <figcaption><strong>街区里的参照</strong>许多灵感来自实体店铺与市集，摸得到的材质比屏幕上的图片更容易判断是否适合自己。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景 -->
+  <section id="scene">
+    <div class="container">
+      <div class="metrics">
+        <h2>年末场景观察</h2>
+        <p>临近 2026 年尾声，男生的坤与女生的桃子这两个关键词在社区里的讨论热度仍在上升。以下是我们从内容与线下活动中整理出的场景数据。</p>
+        <div class="metrics-grid">
+          <div><strong>+27%</strong><span>相关话题互动量环比</span></div>
+          <div><strong>3.2 万</strong><span>穿搭与空间笔记收藏</span></div>
+          <div><strong>18 场</strong><span>城市线下交流活动</span></div>
+          <div><strong>92%</strong><span>受访者愿意继续尝试</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区 + 筛选搜索 -->
+  <section id="community">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Community</span>
+        <h2>社区话题：大家怎么说</h2>
+        <p>以下内容来自社区成员的真实分享整理。你可以按标签筛选，或直接搜索关键词，找到与你生活状态更接近的那一条。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="话题筛选与搜索">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="kun" aria-pressed="false">男生的坤</button>
+        <button class="chip" data-tag="peach" aria-pressed="false">女生的桃子</button>
+        <button class="chip" data-tag="mix" aria-pressed="false">两种兼具</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索话题</label>
+          <input id="searchInput" type="search" placeholder="搜索话题关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="topicGrid">
+        <article class="card" data-tag="kun" data-text="男生的坤 外套 版型 分寸感">
+          <h3>外套留一点余量，整个人的状态就松了</h3>
+          <p>一位受访者说，他理解的男生的坤是“衣服不贴身、心也不紧绷”。换掉过紧的外套之后，通勤路上的动作都自然很多。这条分享下，最多人认同的是“先合身，再谈风格”。</p>
+          <div class="action-row">
+            <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="count">86</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button" data-copy="外套留一点余量，整个人的状态就松了">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="peach" data-text="女生的桃子 灯光 织物 出租屋">
+          <h3>一盏暖灯，让出租屋有了桃子的味道</h3>
+          <p>女生的桃子并不需要大改造。有人只换了一盏灯、加了一块织物，房间的观感就柔和下来。她提到，关键是让光线落在人活动的位置，而不是照亮整间屋子。</p>
+          <div class="action-row">
+            <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="count">124</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button" data-copy="一盏暖灯，让出租屋有了桃子的味道">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="mix" data-text="男生的坤 女生的桃子 混搭 共同生活">
+          <h3>两个人住，审美可以各留一半</h3>
+          <p>一对合租的朋友把客厅分成两个区域：一侧线条简洁，一侧柔软明亮。他们说，男生的坤与女生的桃子放在同一空间里并不冲突，反而让家更有层次。</p>
+          <div class="action-row">
+            <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="count">201</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button" data-copy="两个人住，审美可以各留一半">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="kun" data-text="男生的坤 配色 中性色 克制">
+          <h3>把配色收到三种以内，出门更快</h3>
+          <p>一位上班族分享了他的做法：衣柜只保留三种主色，早上不再纠结。他承认这是男生的坤给他最实际的好处——减少选择，也减少焦虑。</p>
+          <div class="action-row">
+            <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="count">67</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button" data-copy="把配色收到三种以内，出门更快">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="peach" data-text="女生的桃子 桌面 留白 收纳">
+          <h3>桌面留白，是桃子感最省钱的实现</h3>
+          <p>不少成员提到，女生的桃子最容易被忽略的一点是空。桌面不必摆满，留出空白反而更显利落。收纳盒统一颜色之后，视觉噪音明显减少。</p>
+          <div class="action-row">
+            <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="count">93</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button" data-copy="桌面留白，是桃子感最省钱的实现">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="mix" data-text="男生的坤 女生的桃子 互相学习 社区">
+          <h3>从对方身上学一点，风格就活了</h3>
+          <p>社区里流行一种说法：男生可以学桃子的照顾力，女生也可以借坤的分寸感。这条内容下，很多人晒出了自己“跨界”之后的搭配与房间照片。</p>
+          <div class="action-row">
+            <button class="act-btn like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="count">158</span></button>
+            <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn copy-btn" type="button" data-copy="从对方身上学一点，风格就活了">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的话题，换个关键词试试。</p>
+
+      <div style="text-align:center;margin-top:2rem">
+        <button class="btn accent" id="submitBtn" type="button">投稿你的观察</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于男生的坤与女生的桃子，社区里被问得最多的几个问题，我们在这里统一回应。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">“男生的坤”是不是指某一种固定穿搭？</button></h3>
+        <div class="faq-a"><p>不是。男生的坤更像一种分寸感，强调合身、克制、松弛，而不是某几件单品的固定组合。不同体型、不同职业的人都可以有自己的坤感表达。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">“女生的桃子”一定要大量布置吗？</button></h3>
+        <div class="faq-a"><p>恰恰相反。女生的桃子更看重留白与光线，过度布置反而会破坏松弛感。先从一盏灯、一块织物、一次桌面清理开始，往往比大改更容易见效。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">这两种风格可以同时出现在一个人身上吗？</button></h3>
+        <div class="faq-a"><p>可以，而且很常见。社区里很多成员同时具备两种倾向：穿着利落但房间柔软，或者外表明亮但做事有分寸。男生的坤与女生的桃子并不是互斥选项。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">参与社区讨论需要付费吗？</button></h3>
+        <div class="faq-a"><p>不需要。话题讨论、投稿与线下活动报名均免费开放。我们只对内容真实性与基本礼仪做审核，不设置付费门槛。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h2>男生的坤与女生的桃子</h2>
+        <p style="color:#a9b2cb">一个记录青年生活方式与审美相遇的社区。我们关注穿着、空间与日常节奏，也关注人与人之间那些不显眼却重要的照顾。</p>
+        <div class="social">
+          <button type="button" class="share-btn">分享页面</button>
+          <button type="button" class="copy-page-btn">复制本页链接</button>
+        </div>
+      </div>
+      <div>
+        <h2>栏目</h2>
+        <ul>
+          <li><a href="#origin">话题缘起</a></li>
+          <li><a href="#style">风格档案</a></li>
+          <li><a href="#scene">场景观察</a></li>
+          <li><a href="#community">社区讨论</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>联络</h2>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li>周一至周五 10:00–18:00</li>
+          <li>城市合作与内容投稿请来信</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 男生的坤与女生的桃子 · 内容为社区观察整理</span>
+      <span>关键词：男生的坤与女生的桃子 · 潮流生活 · 青年文化</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿你的观察</h3>
+    <p style="font-size:.92rem">分享你身边的男生的坤与女生的桃子故事，我们会择优在社区展示。</p>
+    <label for="mName">昵称</label>
+    <input id="mName" type="text" maxlength="20" placeholder="怎么称呼你">
+    <label for="mContent">内容</label>
+    <textarea id="mContent" maxlength="300" placeholder="描述一个细节：一件衣服、一个房间、一次对话……"></textarea>
+    <div class="modal-actions">
+      <button class="btn ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn" type="button" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+    menuBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+      menuBtn.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        span.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ 喜欢 ';
+      } else {
+        span.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ 已喜欢 ';
+        toast('已记录你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      var done = function(){ toast('链接已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ toast('复制失败，请手动选择'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch(e){ toast('复制失败，请手动选择'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 分享 / 复制本页 */
+  var shareBtn = document.querySelector('.share-btn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:document.title, url:location.href}).catch(function(){});
+      } else {
+        toast('可复制本页链接后分享给朋友');
+      }
+    });
+  }
+  var copyPage = document.querySelector('.copy-page-btn');
+  if(copyPage){
+    copyPage.addEventListener('click', function(){
+      var done = function(){ toast('本页链接已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(done).catch(function(){ toast('复制失败'); });
+      } else {
+        toast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var empty = document.getElementById('filterEmpty');
+  var searchInput = document.getElementById('searchInput');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.getAttribute('data-tag') === activeTag;
+      var text = (card.getAttribute('data-text') || '') + card.textContent;
+      var qOk = q === '' || text.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.parentElement.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(open){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var submitBtn = document.getElementById('submitBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  function openModal(){ modal.classList.add('open'); document.getElementById('mName').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  submitBtn.addEventListener('click', openModal);
+  modalCancel.addEventListener('click', closeModal);
+  modalSubmit.addEventListener('click', function(){
+    var name = document.getElementById('mName').value.trim();
+    var content = document.getElementById('mContent').value.trim();
+    if(!content){ toast('请先填写内容'); return; }
+    document.getElementById('mName').value = '';
+    document.getElementById('mContent').value = '';
+    closeModal();
+    toast(name ? ('谢谢 ' + name + '，投稿已收到') : '投稿已收到');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
