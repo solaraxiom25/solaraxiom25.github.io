@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>77寄米色官网_寄米色品牌介绍_米色系风格指南</title>
+<meta name="description" content="77寄米色官网，专注米色系生活方式的品牌官网，介绍寄米色设计理念、产品系列、配色方案与用户故事，提供米色风格搭配与养护建议。">
+<meta name="keywords" content="77寄米色,寄米色官网,米色系,米色风格,寄米色品牌">
+<link rel="canonical" href="https://www.77jimise.com/">
+<style>
+:root{
+  --ink:#2b2a26;
+  --ink-soft:#55524a;
+  --paper:#f5f2ea;
+  --card:#fffdf8;
+  --line:#e3ddd0;
+  --brand:#a8773f;
+  --brand-deep:#7c5527;
+  --brand-soft:#f0e4d2;
+  --accent:#4f6d63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,50,30,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.2vw,3rem)}
+h2{font-size:clamp(1.35rem,2.2vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.3vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+/* 顶栏 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,242,234,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.06em;
+  color:var(--ink);display:flex;align-items:center;gap:.55rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#e9c79c);
+  box-shadow:0 0 0 4px rgba(168,119,63,.14);
+}
+nav.main-nav ul{
+  display:flex;list-style:none;margin:0;padding:0;gap:1.35rem;
+}
+nav.main-nav a{
+  color:var(--ink-soft);font-size:.95rem;padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  color:var(--brand-deep);border-bottom-color:var(--brand);text-decoration:none;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* 主视觉 */
+.hero{
+  position:relative;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  background:
+    radial-gradient(120% 90% at 88% 8%,rgba(168,119,63,.18),transparent 58%),
+    radial-gradient(90% 70% at 5% 92%,rgba(79,109,99,.14),transparent 60%),
+    linear-gradient(180deg,#fbf9f3,#f2eee3);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  height:60%;border-radius:50%;
+  background:radial-gradient(circle,rgba(168,119,63,.13),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;position:relative;z-index:2;
+}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.24em;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand-deep)}
+.hero-lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand-deep);color:#fff8ef;box-shadow:0 8px 22px rgba(124,85,39,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 28px rgba(124,85,39,.34)}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:rgba(124,85,39,.4)}
+.btn-ghost:hover{background:rgba(168,119,63,.1);text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+  transform:rotate(.6deg);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  border-top:1px solid var(--line);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.2vw,1.9rem);color:var(--brand-deep)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+/* 通用 section */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:44em;margin-bottom:2.2rem}
+.section-head p{color:var(--ink-soft)}
+.kicker{font-size:.78rem;letter-spacing:.22em;color:var(--brand);text-transform:uppercase}
+.alt{background:#fffdf8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* 理念卡片 */
+.idea-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(168,119,63,.45);
+}
+.card .num{
+  display:inline-flex;width:2.1rem;height:2.1rem;align-items:center;justify-content:center;
+  border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);
+  font-weight:700;font-size:.85rem;margin-bottom:.8rem;
+}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+/* 筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand-deep);color:#fff8ef;border-color:var(--brand-deep)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .35rem .25rem .95rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);
+  width:11rem;padding:.3rem 0;outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer;
+}
+.search-box button:hover{background:#e6d3b9}
+/* 产品网格 */
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product .thumb{aspect-ratio:4/3;overflow:hidden;background:#efe8da}
+.product .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.product:hover .thumb img{transform:scale(1.06)}
+.product-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body h3{margin:0}
+.product-body p{margin:0;color:var(--ink-soft);font-size:.92rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.75rem;letter-spacing:.08em;
+  color:var(--accent);background:rgba(79,109,99,.1);
+  padding:.16rem .6rem;border-radius:6px;
+}
+.product-actions{display:flex;align-items:center;gap:.7rem;margin-top:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .85rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover{border-color:#d98a8a;color:#b95757}
+.like-btn.liked{background:#fdeeee;border-color:#e2a3a3;color:#b95757}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.fav-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);
+  padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+}
+/* 配色方案 */
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.swatch{
+  border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;
+  cursor:pointer;transition:transform .2s,box-shadow .2s;text-align:left;
+  padding:0;font:inherit;
+}
+.swatch:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.swatch:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.swatch .color{height:88px}
+.swatch .meta{padding:.7rem .85rem}
+.swatch .meta strong{display:block;font-size:.9rem}
+.swatch .meta span{font-size:.78rem;color:var(--ink-soft);letter-spacing:.06em}
+/* 数据/流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:s}
+.step{
+  background:var(--card);border-left:3px solid var(--brand);border-radius:10px;
+  padding:1.2rem 1.3rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+/* 故事 */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.story-figure{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+blockquote{
+  margin:1.4rem 0;padding:1.1rem 1.4rem;background:var(--brand-soft);
+  border-radius:12px;color:var(--brand-deep);font-style:normal;font-weight:500;
+}
+/* FAQ */
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:var(--card);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;
+  font-weight:600;padding:1rem 1.2rem;cursor:pointer;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(168,119,63,.06)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .icon{color:var(--brand);transition:transform .25s;flex:none}
+.faq-item.open .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+/* 订阅/联系 */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.contact-card h3{font-size:1rem}
+.contact-card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+/* 页脚 */
+footer.site-footer{
+  background:#2f2c25;color:#d9d2c4;padding:clamp(2.4rem,5vw,3.4rem) 0 1.5rem;margin-top:0;
+}
+footer .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#f3ece0;font-size:1rem;margin-bottom:.8rem}
+footer a{color:#cfc6b4}
+footer a:hover{color:#fff}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:#a79e8c;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:80;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-soft)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2f2c25;color:#f4efe4;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:120;opacity:0;pointer-events:none;transition:.3s;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{transform:none;order:-1}
+  .story-grid{grid-template-columns:1fr}
+  footer .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 0;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 1.2rem}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child{border-bottom:0}
+  nav.main-nav a{display:block;padding:.8rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  footer .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"77寄米色",
+  "alternateName":"77寄米色官网",
+  "url":"https://www.77jimise.com/",
+  "description":"77寄米色是专注米色系生活方式的品牌，提供米色风格设计理念、配色方案、产品系列与养护建议。",
+  "slogan":"让米色成为日常的底色",
+  "foundingDate":"2016",
+  "address":{"@type":"PostalAddress","addressCountry":"CN"},
+  "sameAs":["https://www.77jimise.com/","https://www.77jimise.com/notes"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="77寄米色官网首页"><span class="dot" aria-hidden="true"></span>77寄米色</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#idea">品牌理念</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#palette">米色配色</a></li>
+        <li><a href="#story">用户故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">77寄米色 · 米色系生活方式</span>
+        <h1>77寄米色<span>官网</span>，把温柔的光留在日常里</h1>
+        <p class="hero-lead">77寄米色专注米色系生活方式十年，从面料、器物到空间配色，用低饱和的色彩秩序，搭起一座安定、耐看、可以长久相处的日常。这里记录我们的设计方法、产品系列、真实用户故事与养护建议。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览产品系列</a>
+          <a class="btn btn-ghost" href="#idea">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10 年</strong><span>米色系设计与打样经验</span></div>
+          <div><strong>36 组</strong><span>已验证的米色调色配方</span></div>
+          <div><strong>2.4 万+</strong><span>米色生活方式的同行者</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=1000&q=70" alt="77寄米色官网主视觉，米色系客厅空间与暖色调布料器物陈列" width="1000" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="idea" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Idea</span>
+        <h2>为什么我们只做米色系</h2>
+        <p>米色不是一种颜色，而是一种观看世界的方式。它介于白与褐之间，容纳了晨光、亚麻、陶土与旧纸张的层次。77寄米色把这种秩序拆解成可执行的配色方法，让每个人的家、衣橱与工作台都能稳定在同一套温柔的色域里。</p>
+      </div>
+      <div class="idea-grid">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>克制的色彩秩序</h3>
+          <p>我们从不超过三种主色，用明度差替代数量差，让米白、燕麦、驼色与浅咖在同一空间里彼此呼应，而不是互相争夺注意力。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>真实的材质手感</h3>
+          <p>米色最怕失真。77寄米色坚持在自然光下确认染色，亚麻、棉麻混纺、陶土釉面都要经过三个月以上的日晒与擦拭测试才允许上线。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>可以生活一百年</h3>
+          <p>米色系的耐看来自时间。我们设计的产品不追赶季度潮流，而是考虑三年后、五年后，它依然能安静地留在橱柜与衣柜里。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>可被复制的方案</h3>
+          <p>每一件产品都附有配色说明与搭配建议，用户可以照着切换软装、更换织物，而无需重新推翻整个家的风格。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Collections</span>
+        <h2>77寄米色产品系列</h2>
+        <p>按使用场景分为织物、器物与软装三大类。点击标签筛选，或输入关键词查找你想要的米色单品；每条产品都标注了色号与适用空间。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="fabric">织物</button>
+        <button class="chip" data-filter="ware">器物</button>
+        <button class="chip" data-filter="soft">软装</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索产品</label>
+          <input id="searchInput" type="search" placeholder="搜索：亚麻 / 陶土 / 驼色…">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product" data-cat="fabric" data-keywords="亚麻 米白 织物 卧室 窗帘 色号 燕麦">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=700&q=70" alt="77寄米色亚麻织物系列，燕麦米色窗帘与床上用品实拍" loading="lazy">
+          </div>
+          <div class="product-body">
+            <span class="tag">织物 · 燕麦色</span>
+            <h3>燕麦米亚麻四件套</h3>
+            <p>100% 高支亚麻，经三次水洗软化，色号 JM-02 燕麦米，适合朝北房间提亮整体氛围。</p>
+            <div class="product-actions">
+              <button class="like-btn" type="button" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="soft" data-keywords="驼色 地毯 软装 客厅 色号 羊毛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=70" alt="77寄米色驼色羊毛地毯，铺设在米色客厅沙发前的实拍" loading="lazy">
+          </div>
+          <div class="product-body">
+            <span class="tag">软装 · 驼色</span>
+            <h3>驼色手工羊毛短绒毯</h3>
+            <p>色号 JM-07 驼色，短绒密度高，脚感温暖；米色地板与浅色沙发之间用它承担过渡的角色。</p>
+            <div class="product-actions">
+              <button class="like-btn" type="button" data-count="96">♡ <span>96</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="ware" data-keywords="陶土 器物 杯子 餐桌 色号 浅咖">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=700&q=70" alt="77寄米色陶土杯碟套装，浅咖色釉面器物摆放在米色桌布上" loading="lazy">
+          </div>
+          <div class="product-body">
+            <span class="tag">器物 · 浅咖</span>
+            <h3>浅咖釉陶土杯碟套装</h3>
+            <p>手工拉坯，釉面有细微颗粒，色号 JM-11 浅咖。米色系餐桌上一只杯子，就能让整桌安静下来。</p>
+            <div class="product-actions">
+              <button class="like-btn" type="button" data-count="152">♡ <span>152</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="fabric" data-keywords="棉麻 沙发 罩 织物 客厅 色号 米白">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=70" alt="77寄米色米白棉麻沙发罩，覆盖在米色系客厅沙发上的实拍" loading="lazy">
+          </div>
+          <div class="product-body">
+            <span class="tag">织物 · 米白</span>
+            <h3>米白棉麻沙发套</h3>
+            <p>可拆洗棉麻混纺，色号 JM-01 米白，防滑底面。适合有孩子的家庭，也能在换季时快速更新空间气质。</p>
+            <div class="product-actions">
+              <button class="like-btn" type="button" data-count="74">♡ <span>74</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="ware" data-keywords="陶 花瓶 器物 桌面 色号 沙色">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=70" alt="77寄米色沙色哑光陶花瓶，插着干燥芦苇摆在窗台上" loading="lazy">
+          </div>
+          <div class="product-body">
+            <span class="tag">器物 · 沙色</span>
+            <h3>沙色哑光陶花瓶</h3>
+            <p>色号 JM-15 沙色，哑光施釉，瓶口收窄适合插干枝与芦苇。米色窗台的一处小小重心。</p>
+            <div class="product-actions">
+              <button class="like-btn" type="button" data-count="63">♡ <span>63</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="soft" data-keywords="窗帘 遮光 软装 卧室 色号 奶茶">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=700&q=70" alt="77寄米色奶茶色棉质窗帘，卧室窗边自然光透入的实拍" loading="lazy">
+          </div>
+          <div class="product-body">
+            <span class="tag">软装 · 奶茶</span>
+            <h3>奶茶色双层遮光窗帘</h3>
+            <p>色号 JM-20 奶茶，外层棉质内层遮光纱，透光率约 35%。让米色系的清晨保留一点柔和的亮度。</p>
+            <div class="product-actions">
+              <button class="like-btn" type="button" data-count="110">♡ <span>110</span></button>
+              <button class="fav-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的米色单品，试试「亚麻」「陶土」或切换全部标签。</p>
+    </div>
+  </section>
+
+  <section id="palette" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Color System</span>
+        <h2>77寄米色标准色盘</h2>
+        <p>我们公开六个核心色号，它们覆盖了从大面积墙面到小面积点缀的完整层次。点击任意色块可复制色值，方便你在自己的空间方案中对照使用。</p>
+      </div>
+      <div class="palette-grid">
+        <button class="swatch" type="button" data-hex="#F3EDE2"><span class="color" style="background:#F3EDE2"></span><span class="meta"><strong>JM-01 米白</strong><span>#F3EDE2</span></span></button>
+        <button class="swatch" type="button" data-hex="#E4D7C3"><span class="color" style="background:#E4D7C3"></span><span class="meta"><strong>JM-02 燕麦</strong><span>#E4D7C3</span></span></button>
+        <button class="swatch" type="button" data-hex="#D2B48C"><span class="color" style="background:#D2B48C"></span><span class="meta"><strong>JM-07 驼色</strong><span>#D2B48C</span></span></button>
+        <button class="swatch" type="button" data-hex="#B99A76"><span class="color" style="background:#B99A76"></span><span class="meta"><strong>JM-11 浅咖</strong><span>#B99A76</span></span></button>
+        <button class="swatch" type="button" data-hex="#C9BBA6"><span class="color" style="background:#C9BBA6"></span><span class="meta"><strong>JM-15 沙色</strong><span>#C9BBA6</span></span></button>
+        <button class="swatch" type="button" data-hex="#DCC3A8"><span class="color" style="background:#DCC3A8"></span><span class="meta"><strong>JM-20 奶茶</strong><span>#DCC3A8</span></span></button>
+      </div>
+
+      <div class="steps" style="margin-top:2.2rem">
+        <div class="step">
+          <h3>第一步 · 定底色</h3>
+          <p>墙面与地板选择 JM-01 米白，确定空间的整体明度，避免一开始就过深。</p>
+        </div>
+        <div class="step">
+          <h3>第二步 · 加中间层</h3>
+          <p>用 JM-02 燕麦与 JM-20 奶茶承担窗帘、沙发、床品的面积，形成稳定过渡。</p>
+        </div>
+        <div class="step">
+          <h3>第三步 · 点睛</h3>
+          <p>JM-07 驼色与 JM-11 浅咖只占十分之一面积，落在器物、抱枕与地毯上即可。</p>
+        </div>
+        <div class="step">
+          <h3>第四步 · 留白</h3>
+          <p>留出至少 20% 的空墙面与未铺装区域，让米色自己呼吸，避免堆叠过满。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Stories</span>
+        <h2>来自米色生活的用户故事</h2>
+        <p>我们收到过许多关于米色搭配的来信。它们来自不同的城市与户型，却共享同一种对安静与秩序的需求。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-figure">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="77寄米色用户故事配图，米色系工作区与亚麻织物细节" loading="lazy">
+        </div>
+        <div>
+          <h3>“把出租屋的墙刷成米白之后，照片都不一样了”</h3>
+          <p>杭州的李女士在租房条件下做了一次低成本改造：墙面刷 JM-01 米白，窗帘换成 JM-20 奶茶，沙发套用 JM-02 燕麦。整套改动不到三天完成，预算控制在两千元以内。她说，米色让原本偏冷的房间多了一层暖光，晚上开灯时，屋子里像被轻轻包住。</p>
+          <blockquote>“以前觉得米色就是单调，现在才明白，单调和克制之间隔着一条很细的线，77寄米色的配色说明帮我把这条线找到了。”</blockquote>
+          <p>类似的反馈我们每年都会整理成册。米色系真正的门槛不在于色值本身，而在于比例：底色占七成，中间层占两成，点睛色占一成，这个配比几乎决定了空间的成败。</p>
+        </div>
+      </div>
+
+      <div class="idea-grid" style="margin-top:2.6rem">
+        <article class="card">
+          <h3>书房改造</h3>
+          <p>广州的陈先生用沙色陶花瓶与驼色毛毯改造了十平米的阳台书房，米色桌面与浅咖杯碟成为每天开工前的仪式感。</p>
+        </article>
+        <article class="card">
+          <h3>小户型提亮</h3>
+          <p>成都的吴女士在四十平米的单间里保留了大面积米白墙面，只在地面放一张奶茶色短绒毯，空间显得更连贯。</p>
+        </article>
+        <article class="card">
+          <h3>亲子空间</h3>
+          <p>南京的周先生选择可拆洗的米白棉麻沙发套，孩子涂画之后直接水洗，米色系反而比浅灰更耐脏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于米色系，常被问到的几个问题</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">米色系是不是很容易显得脏？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>关键在于明度与材质。浅米白需要选择可水洗、抗污处理的织物；深一度的燕麦与浅咖则对日常污渍更宽容。77寄米色在产品说明里会标注清洁方式与推荐位置，遵循说明使用，米色系的维护成本并不比灰色高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">朝北的房间适合用米色吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>非常适合。朝北房间自然光偏冷，米白与奶茶色能补足暖度，建议把大面积底色控制在 JM-01 与 JM-20 之间，避免直接使用驼色或浅咖做大面积铺陈，否则容易显得沉。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不同批次的米色会有色差吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>天然纤维与手工施釉本身存在微小差异。77寄米色在出厂前会按标准色卡逐件比对，同一订单内的产品色差控制在肉眼不易察觉的范围内，肉眼可见的差异我们会提前告知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">米色系空间如何避免单调？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>用材质替换颜色。同为米色，亚麻的粗粝、陶土的哑光、羊毛的绒感会带来完全不同的层次；再留出一两件低饱和的绿植或旧木家具，空间立刻有了呼吸感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">77寄米色的产品可以整套购买吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。我们提供按空间划分的组合方案，例如「卧室米色基础组」「客厅过渡组合」，下单时可备注你的墙面色号与采光方向，我们会给出调整建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>与77寄米色保持联系</h2>
+        <p>无论你是想咨询配色方案、了解产品库存，还是希望分享自己的米色生活改造，都可以通过以下方式联系我们。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>配色咨询</h3>
+          <p>提供户型图与采光方向，我们会给出米色系配色建议与色号顺序，三个工作日内回复。</p>
+          <p><a href="mailto:color@77jimise.com">color@77jimise.com</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>产品与售后</h3>
+          <p>产品批次、清洗养护、换货流程等问题，可通过客服邮箱获取详细说明。</p>
+          <p><a href="mailto:service@77jimise.com">service@77jimise.com</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>用户故事征集</h3>
+          <p>投稿你的米色空间改造经历，被选中的故事将收录进年度米色生活手册。</p>
+          <p><a href="mailto:story@77jimise.com">story@77jimise.com</a></p>
+        </div>
+      </div>
+      <div style="margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.8rem">
+        <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+        <button class="btn btn-ghost" type="button" id="submitBtn">投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>77寄米色</h3>
+        <p style="font-size:.92rem">77寄米色品牌官方网站，专注米色系生活方式的色彩研究、织物器物设计与空间配色建议，让米色成为日常的底色。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#idea">品牌理念</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#palette">米色配色</a></li>
+          <li><a href="#story">用户故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:color@77jimise.com">color@77jimise.com</a></li>
+          <li><a href="mailto:service@77jimise.com">service@77jimise.com</a></li>
+          <li><a href="mailto:story@77jimise.com">story@77jimise.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 77寄米色 · 米色系生活方式品牌</span>
+      <span>关键词：77寄米色官网 ｜ 寄米色品牌 ｜ 米色风格指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* 产品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.product');
+  var input = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  input.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.toggle('liked')){
+        n++; btn.dataset.count = n;
+        span.textContent = n;
+        btn.innerHTML = '♥ <span>' + n + '</span>';
+        toast('已点赞，谢谢你的喜欢');
+      } else {
+        n--; btn.dataset.count = n;
+        btn.innerHTML = '♡ <span>' + n + '</span>';
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 色值复制 */
+  document.querySelectorAll('.swatch').forEach(function(sw){
+    sw.addEventListener('click', function(){
+      var hex = sw.dataset.hex;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(hex).then(function(){
+          toast('已复制色值 ' + hex);
+        }, function(){
+          toast('色值：' + hex);
+        });
+      } else {
+        toast('色值：' + hex);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var body = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      body.style.maxHeight = open ? body.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('请手动复制地址栏链接'); });
+    } else {
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'77寄米色官网', text:'米色系生活方式品牌，配色与文化指南', url:url}).catch(function(){});
+    } else {
+      toast('分享链接：' + url);
+    }
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    toast('投稿邮箱：story@77jimise.com');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
